@@ -1,0 +1,401 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x9A85EB7A9A85EB7A",
+      "device": "xc7a35tcsg324-1",
+      "name": "design_and_or",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2019.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "xup_inv_1": "",
+      "xup_inv_2": "",
+      "xup_inv_3": "",
+      "xup_and2_0": "",
+      "xup_and2_1": "",
+      "xup_or4_0": "",
+      "xup_and2_2": "",
+      "xup_and2_3": "",
+      "xup_or3_0": "",
+      "xup_or3_1": "",
+      "xup_and2_4": "",
+      "xup_and2_5": "",
+      "xup_and2_6": "",
+      "xup_and3_0": "",
+      "xup_or5_0": "",
+      "xup_and2_7": "",
+      "xup_and2_8": "",
+      "xup_or2_0": "",
+      "xup_and2_9": "",
+      "xup_and2_10": "",
+      "xup_and2_11": "",
+      "xup_or4_1": "",
+      "xup_and2_12": "",
+      "xup_and2_13": "",
+      "xup_and2_14": "",
+      "xup_or4_2": ""
+    },
+    "ports": {
+      "sw0": {
+        "direction": "I"
+      },
+      "sw1": {
+        "direction": "I"
+      },
+      "sw2": {
+        "direction": "I"
+      },
+      "sw3": {
+        "direction": "I"
+      },
+      "y_0": {
+        "direction": "O"
+      },
+      "y_1": {
+        "direction": "O"
+      },
+      "y_2": {
+        "direction": "O"
+      },
+      "y_3": {
+        "direction": "O"
+      },
+      "y_4": {
+        "direction": "O"
+      },
+      "y_5": {
+        "direction": "O"
+      },
+      "y_6": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "xup_inv_1": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "design_and_or_xup_inv_1_0"
+      },
+      "xup_inv_2": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "design_and_or_xup_inv_2_0"
+      },
+      "xup_inv_3": {
+        "vlnv": "xilinx.com:xup:xup_inv:1.0",
+        "xci_name": "design_and_or_xup_inv_3_0"
+      },
+      "xup_and2_0": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_0_0"
+      },
+      "xup_and2_1": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_1_0"
+      },
+      "xup_or4_0": {
+        "vlnv": "xilinx.com:xup:xup_or4:1.0",
+        "xci_name": "design_and_or_xup_or4_0_0"
+      },
+      "xup_and2_2": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_2_0"
+      },
+      "xup_and2_3": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_3_0"
+      },
+      "xup_or3_0": {
+        "vlnv": "xilinx.com:xup:xup_or3:1.0",
+        "xci_name": "design_and_or_xup_or3_0_0"
+      },
+      "xup_or3_1": {
+        "vlnv": "xilinx.com:xup:xup_or3:1.0",
+        "xci_name": "design_and_or_xup_or3_1_0"
+      },
+      "xup_and2_4": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_4_0"
+      },
+      "xup_and2_5": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_5_0"
+      },
+      "xup_and2_6": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_6_0"
+      },
+      "xup_and3_0": {
+        "vlnv": "xilinx.com:xup:xup_and3:1.0",
+        "xci_name": "design_and_or_xup_and3_0_0"
+      },
+      "xup_or5_0": {
+        "vlnv": "xilinx.com:xup:xup_or5:1.0",
+        "xci_name": "design_and_or_xup_or5_0_0"
+      },
+      "xup_and2_7": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_7_0"
+      },
+      "xup_and2_8": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_8_0"
+      },
+      "xup_or2_0": {
+        "vlnv": "xilinx.com:xup:xup_or2:1.0",
+        "xci_name": "design_and_or_xup_or2_0_0"
+      },
+      "xup_and2_9": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_9_0"
+      },
+      "xup_and2_10": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_10_0"
+      },
+      "xup_and2_11": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_11_0"
+      },
+      "xup_or4_1": {
+        "vlnv": "xilinx.com:xup:xup_or4:1.0",
+        "xci_name": "design_and_or_xup_or4_1_0"
+      },
+      "xup_and2_12": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_12_0"
+      },
+      "xup_and2_13": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_13_0"
+      },
+      "xup_and2_14": {
+        "vlnv": "xilinx.com:xup:xup_and2:1.0",
+        "xci_name": "design_and_or_xup_and2_14_0"
+      },
+      "xup_or4_2": {
+        "vlnv": "xilinx.com:xup:xup_or4:1.0",
+        "xci_name": "design_and_or_xup_or4_2_0"
+      }
+    },
+    "nets": {
+      "sw1_1": {
+        "ports": [
+          "sw1",
+          "xup_inv_1/a",
+          "xup_and2_0/a",
+          "xup_or3_1/a",
+          "xup_and3_0/a",
+          "xup_and2_10/a",
+          "xup_and2_11/a",
+          "xup_and2_13/a"
+        ]
+      },
+      "sw2_1": {
+        "ports": [
+          "sw2",
+          "xup_inv_2/a",
+          "xup_or4_0/b",
+          "xup_and2_3/a",
+          "xup_and2_5/b",
+          "xup_and2_6/a",
+          "xup_and2_8/a",
+          "xup_and2_12/b",
+          "xup_and2_14/a"
+        ]
+      },
+      "sw3_1": {
+        "ports": [
+          "sw3",
+          "xup_inv_3/a",
+          "xup_and2_0/b",
+          "xup_and2_3/b",
+          "xup_or3_1/c",
+          "xup_and3_0/c"
+        ]
+      },
+      "xup_inv_1_y": {
+        "ports": [
+          "xup_inv_1/y",
+          "xup_and2_1/a",
+          "xup_or3_0/a",
+          "xup_and2_4/a",
+          "xup_and2_5/a",
+          "xup_and2_7/a",
+          "xup_and2_12/a"
+        ]
+      },
+      "xup_inv_3_y": {
+        "ports": [
+          "xup_inv_3/y",
+          "xup_and2_1/b",
+          "xup_and2_2/b",
+          "xup_and2_4/b",
+          "xup_and2_6/b",
+          "xup_and2_7/b",
+          "xup_and2_8/b",
+          "xup_and2_9/b",
+          "xup_and2_11/b",
+          "xup_and2_14/b"
+        ]
+      },
+      "sw0_1": {
+        "ports": [
+          "sw0",
+          "xup_or4_0/a",
+          "xup_or5_0/a",
+          "xup_or4_1/a",
+          "xup_or4_2/a"
+        ]
+      },
+      "xup_and2_0_y": {
+        "ports": [
+          "xup_and2_0/y",
+          "xup_or4_0/c"
+        ]
+      },
+      "xup_and2_1_y": {
+        "ports": [
+          "xup_and2_1/y",
+          "xup_or4_0/d"
+        ]
+      },
+      "xup_or4_0_y": {
+        "ports": [
+          "xup_or4_0/y",
+          "y_0"
+        ]
+      },
+      "xup_inv_2_y": {
+        "ports": [
+          "xup_inv_2/y",
+          "xup_and2_2/a",
+          "xup_or3_1/b",
+          "xup_and3_0/b",
+          "xup_and2_9/a",
+          "xup_and2_10/b",
+          "xup_and2_13/b"
+        ]
+      },
+      "xup_and2_2_y": {
+        "ports": [
+          "xup_and2_2/y",
+          "xup_or3_0/b"
+        ]
+      },
+      "xup_and2_3_y": {
+        "ports": [
+          "xup_and2_3/y",
+          "xup_or3_0/c"
+        ]
+      },
+      "xup_or3_0_y": {
+        "ports": [
+          "xup_or3_0/y",
+          "y_1"
+        ]
+      },
+      "xup_or3_1_y": {
+        "ports": [
+          "xup_or3_1/y",
+          "y_2"
+        ]
+      },
+      "xup_and2_4_y": {
+        "ports": [
+          "xup_and2_4/y",
+          "xup_or5_0/b"
+        ]
+      },
+      "xup_and2_5_y": {
+        "ports": [
+          "xup_and2_5/y",
+          "xup_or5_0/c"
+        ]
+      },
+      "xup_and2_6_y": {
+        "ports": [
+          "xup_and2_6/y",
+          "xup_or5_0/d"
+        ]
+      },
+      "xup_and3_0_y": {
+        "ports": [
+          "xup_and3_0/y",
+          "xup_or5_0/e"
+        ]
+      },
+      "xup_or5_0_y": {
+        "ports": [
+          "xup_or5_0/y",
+          "y_3"
+        ]
+      },
+      "xup_and2_7_y": {
+        "ports": [
+          "xup_and2_7/y",
+          "xup_or2_0/a"
+        ]
+      },
+      "xup_and2_8_y": {
+        "ports": [
+          "xup_and2_8/y",
+          "xup_or2_0/b"
+        ]
+      },
+      "xup_or2_0_y": {
+        "ports": [
+          "xup_or2_0/y",
+          "y_4"
+        ]
+      },
+      "xup_and2_9_y": {
+        "ports": [
+          "xup_and2_9/y",
+          "xup_or4_1/b"
+        ]
+      },
+      "xup_and2_10_y": {
+        "ports": [
+          "xup_and2_10/y",
+          "xup_or4_1/c"
+        ]
+      },
+      "xup_and2_11_y": {
+        "ports": [
+          "xup_and2_11/y",
+          "xup_or4_1/d"
+        ]
+      },
+      "xup_or4_1_y": {
+        "ports": [
+          "xup_or4_1/y",
+          "y_5"
+        ]
+      },
+      "xup_and2_12_y": {
+        "ports": [
+          "xup_and2_12/y",
+          "xup_or4_2/b"
+        ]
+      },
+      "xup_and2_13_y": {
+        "ports": [
+          "xup_and2_13/y",
+          "xup_or4_2/c"
+        ]
+      },
+      "xup_and2_14_y": {
+        "ports": [
+          "xup_and2_14/y",
+          "xup_or4_2/d"
+        ]
+      },
+      "xup_or4_2_y": {
+        "ports": [
+          "xup_or4_2/y",
+          "y_6"
+        ]
+      }
+    }
+  }
+}

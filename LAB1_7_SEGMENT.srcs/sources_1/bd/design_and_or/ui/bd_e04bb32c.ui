@@ -1,0 +1,76 @@
+{
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0.19  2019-03-26 bk=1.5019 VDI=41 GEI=35 GUI=JA:9.0 non-TLS
+#  -string -flagsOSRD
+preplace port sw0 -pg 1 -lvl 0 -x 0 -y 1110 -defaultsOSRD
+preplace port sw1 -pg 1 -lvl 0 -x 0 -y 370 -defaultsOSRD
+preplace port sw2 -pg 1 -lvl 0 -x 0 -y 240 -defaultsOSRD
+preplace port sw3 -pg 1 -lvl 0 -x 0 -y 390 -defaultsOSRD
+preplace port y_0 -pg 1 -lvl 4 -x 640 -y 840 -defaultsOSRD
+preplace port y_1 -pg 1 -lvl 4 -x 640 -y 460 -defaultsOSRD
+preplace port y_2 -pg 1 -lvl 4 -x 640 -y 160 -defaultsOSRD
+preplace port y_3 -pg 1 -lvl 4 -x 640 -y 1320 -defaultsOSRD
+preplace port y_4 -pg 1 -lvl 4 -x 640 -y 1910 -defaultsOSRD
+preplace port y_5 -pg 1 -lvl 4 -x 640 -y 610 -defaultsOSRD
+preplace port y_6 -pg 1 -lvl 4 -x 640 -y 1550 -defaultsOSRD
+preplace inst xup_inv_1 -pg 1 -lvl 1 -x 110 -y 440 -defaultsOSRD
+preplace inst xup_inv_2 -pg 1 -lvl 1 -x 110 -y 300 -defaultsOSRD
+preplace inst xup_inv_3 -pg 1 -lvl 1 -x 110 -y 540 -defaultsOSRD
+preplace inst xup_and2_0 -pg 1 -lvl 2 -x 330 -y 760 -defaultsOSRD
+preplace inst xup_and2_1 -pg 1 -lvl 2 -x 330 -y 900 -defaultsOSRD
+preplace inst xup_or4_0 -pg 1 -lvl 3 -x 540 -y 840 -defaultsOSRD
+preplace inst xup_and2_2 -pg 1 -lvl 2 -x 330 -y 70 -defaultsOSRD
+preplace inst xup_and2_3 -pg 1 -lvl 2 -x 330 -y 250 -defaultsOSRD
+preplace inst xup_or3_0 -pg 1 -lvl 3 -x 540 -y 460 -defaultsOSRD
+preplace inst xup_or3_1 -pg 1 -lvl 3 -x 540 -y 160 -defaultsOSRD
+preplace inst xup_and2_4 -pg 1 -lvl 2 -x 330 -y 1300 -defaultsOSRD
+preplace inst xup_and2_5 -pg 1 -lvl 2 -x 330 -y 1780 -defaultsOSRD
+preplace inst xup_and2_6 -pg 1 -lvl 2 -x 330 -y 1420 -defaultsOSRD
+preplace inst xup_and3_0 -pg 1 -lvl 2 -x 330 -y 1030 -defaultsOSRD
+preplace inst xup_or5_0 -pg 1 -lvl 3 -x 540 -y 1320 -defaultsOSRD
+preplace inst xup_and2_7 -pg 1 -lvl 2 -x 330 -y 1900 -defaultsOSRD
+preplace inst xup_and2_8 -pg 1 -lvl 2 -x 330 -y 2020 -defaultsOSRD
+preplace inst xup_or2_0 -pg 1 -lvl 3 -x 540 -y 1910 -defaultsOSRD
+preplace inst xup_and2_9 -pg 1 -lvl 2 -x 330 -y 520 -defaultsOSRD
+preplace inst xup_and2_10 -pg 1 -lvl 2 -x 330 -y 370 -defaultsOSRD
+preplace inst xup_and2_11 -pg 1 -lvl 2 -x 330 -y 640 -defaultsOSRD
+preplace inst xup_or4_1 -pg 1 -lvl 3 -x 540 -y 610 -defaultsOSRD
+preplace inst xup_and2_12 -pg 1 -lvl 2 -x 330 -y 1540 -defaultsOSRD
+preplace inst xup_and2_13 -pg 1 -lvl 2 -x 330 -y 1180 -defaultsOSRD
+preplace inst xup_and2_14 -pg 1 -lvl 2 -x 330 -y 1660 -defaultsOSRD
+preplace inst xup_or4_2 -pg 1 -lvl 3 -x 540 -y 1550 -defaultsOSRD
+preplace netloc sw1_1 1 0 3 20 370 240 140 NJ
+preplace netloc sw2_1 1 0 3 20 240 210 830 NJ
+preplace netloc sw3_1 1 0 3 30 380 200 180 NJ
+preplace netloc xup_inv_1_y 1 1 2 190 440 NJ
+preplace netloc xup_inv_3_y 1 1 1 220 80n
+preplace netloc sw0_1 1 0 3 NJ 1110 NJ 1110 460
+preplace netloc xup_and2_0_y 1 2 1 430 760n
+preplace netloc xup_and2_1_y 1 2 1 430 870n
+preplace netloc xup_or4_0_y 1 3 1 NJ 840
+preplace netloc xup_inv_2_y 1 1 2 230 160 NJ
+preplace netloc xup_and2_2_y 1 2 1 460 70n
+preplace netloc xup_and2_3_y 1 2 1 450 250n
+preplace netloc xup_or3_0_y 1 3 1 NJ 460
+preplace netloc xup_or3_1_y 1 3 1 NJ 160
+preplace netloc xup_and2_4_y 1 2 1 N 1300
+preplace netloc xup_and2_5_y 1 2 1 450 1320n
+preplace netloc xup_and2_6_y 1 2 1 440 1340n
+preplace netloc xup_and3_0_y 1 2 1 430 1030n
+preplace netloc xup_or5_0_y 1 3 1 NJ 1320
+preplace netloc xup_and2_7_y 1 2 1 N 1900
+preplace netloc xup_and2_8_y 1 2 1 440 1920n
+preplace netloc xup_or2_0_y 1 3 1 NJ 1910
+preplace netloc xup_and2_9_y 1 2 1 420 520n
+preplace netloc xup_and2_10_y 1 2 1 430 370n
+preplace netloc xup_and2_11_y 1 2 1 N 640
+preplace netloc xup_or4_1_y 1 3 1 NJ 610
+preplace netloc xup_and2_12_y 1 2 1 N 1540
+preplace netloc xup_and2_13_y 1 2 1 420 1180n
+preplace netloc xup_and2_14_y 1 2 1 460 1580n
+preplace netloc xup_or4_2_y 1 3 1 NJ 1550
+levelinfo -pg 1 0 110 330 540 640
+pagesize -pg 1 -db -bbox -sgen -80 0 720 2090
+"
+}
+

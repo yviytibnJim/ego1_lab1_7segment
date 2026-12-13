@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"design_and_or": {
+			"proto_instances": {
+			}
+		}
+	}
+}
